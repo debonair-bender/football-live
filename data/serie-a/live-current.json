@@ -1,44 +1,9 @@
 {
   "competition": "Serie A",
   "espnId": "ita.1",
-  "date": "2026-11-30",
-  "updatedAt": "2026-11-30T17:53:01.395198+00:00",
-  "total": 2,
-  "liveCount": 1,
-  "matches": [
-    {
-      "id": "401875095",
-      "date": "2026-11-30T17:30Z",
-      "homeTeam": "Lecce",
-      "awayTeam": "Atalanta",
-      "homeScore": 1,
-      "awayScore": 2,
-      "status": "FIRST_HALF",
-      "espnStatus": "STATUS_FIRST_HALF",
-      "statusDetail": "20'",
-      "state": "in",
-      "elapsed": "20'",
-      "period": 1,
-      "isLive": true,
-      "isFinished": false,
-      "venue": "Via Del Mare"
-    },
-    {
-      "id": "401875019",
-      "date": "2026-11-30T19:45Z",
-      "homeTeam": "Cagliari",
-      "awayTeam": "AC Milan",
-      "homeScore": 0,
-      "awayScore": 0,
-      "status": "SCHEDULED",
-      "espnStatus": "STATUS_SCHEDULED",
-      "statusDetail": "Mon, November 30th at 2:45 PM EST",
-      "state": "pre",
-      "elapsed": "0'",
-      "period": null,
-      "isLive": false,
-      "isFinished": false,
-      "venue": "Unipol Domus"
-    }
-  ]
+  "date": "2026-12-01",
+  "updatedAt": "2026-12-01T08:11:34.831991+00:00",
+  "total": 0,
+  "liveCount": 0,
+  "matches": []
 }

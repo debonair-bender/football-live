@@ -1,27 +1,9 @@
 {
   "competition": "Serie B",
   "espnId": "ita.2",
-  "date": "2026-11-30",
-  "updatedAt": "2026-11-29T23:32:34.608667+00:00",
-  "total": 1,
+  "date": "2026-12-01",
+  "updatedAt": "2026-12-01T08:11:34.971647+00:00",
+  "total": 0,
   "liveCount": 0,
-  "matches": [
-    {
-      "id": "401899526",
-      "date": "2026-11-30T19:30Z",
-      "homeTeam": "Catanzaro",
-      "awayTeam": "US Avellino",
-      "homeScore": 0,
-      "awayScore": 0,
-      "status": "SCHEDULED",
-      "espnStatus": "STATUS_SCHEDULED",
-      "statusDetail": "Mon, November 30th at 2:30 PM EST",
-      "state": "pre",
-      "elapsed": "0'",
-      "period": null,
-      "isLive": false,
-      "isFinished": false,
-      "venue": "Stadio Nicola Ceravolo"
-    }
-  ]
+  "matches": []
 }
