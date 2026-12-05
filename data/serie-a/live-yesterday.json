@@ -1,17 +1,17 @@
 {
   "competition": "Serie A",
   "espnId": "ita.1",
-  "date": "2026-12-04",
-  "updatedAt": "2026-12-05T05:21:40.122848+00:00",
-  "total": 1,
+  "date": "2026-12-05",
+  "updatedAt": "2026-12-05T23:38:20.078309+00:00",
+  "total": 3,
   "liveCount": 0,
   "matches": [
     {
-      "id": "401874984",
-      "date": "2026-12-04T19:45Z",
-      "homeTeam": "Bologna",
-      "awayTeam": "AS Roma",
-      "homeScore": 1,
+      "id": "401874975",
+      "date": "2026-12-05T14:00Z",
+      "homeTeam": "Monza",
+      "awayTeam": "Como",
+      "homeScore": 2,
       "awayScore": 0,
       "status": "FINISHED",
       "espnStatus": "STATUS_FULL_TIME",
@@ -21,7 +21,41 @@
       "period": 2,
       "isLive": false,
       "isFinished": true,
-      "venue": "Renato Dall'Ara"
+      "venue": "U-Power Stadium"
+    },
+    {
+      "id": "401875023",
+      "date": "2026-12-05T17:00Z",
+      "homeTeam": "Frosinone",
+      "awayTeam": "Internazionale",
+      "homeScore": 4,
+      "awayScore": 4,
+      "status": "FINISHED",
+      "espnStatus": "STATUS_FULL_TIME",
+      "statusDetail": "FT",
+      "state": "post",
+      "elapsed": "90'+6'",
+      "period": 2,
+      "isLive": false,
+      "isFinished": true,
+      "venue": "Stadio Benito Stirpe"
+    },
+    {
+      "id": "401874788",
+      "date": "2026-12-05T19:45Z",
+      "homeTeam": "Napoli",
+      "awayTeam": "Lecce",
+      "homeScore": 0,
+      "awayScore": 1,
+      "status": "FINISHED",
+      "espnStatus": "STATUS_FULL_TIME",
+      "statusDetail": "FT",
+      "state": "post",
+      "elapsed": "90'+6'",
+      "period": 2,
+      "isLive": false,
+      "isFinished": true,
+      "venue": "Stadio Diego Armando Maradona"
     }
   ]
 }
