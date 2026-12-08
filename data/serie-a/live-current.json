@@ -1,44 +1,9 @@
 {
   "competition": "Serie A",
   "espnId": "ita.1",
-  "date": "2026-12-07",
-  "updatedAt": "2026-12-07T17:57:05.342744+00:00",
-  "total": 2,
-  "liveCount": 1,
-  "matches": [
-    {
-      "id": "401875011",
-      "date": "2026-12-07T17:30Z",
-      "homeTeam": "Venezia",
-      "awayTeam": "Sassuolo",
-      "homeScore": 0,
-      "awayScore": 1,
-      "status": "FIRST_HALF",
-      "espnStatus": "STATUS_FIRST_HALF",
-      "statusDetail": "26'",
-      "state": "in",
-      "elapsed": "26'",
-      "period": 1,
-      "isLive": true,
-      "isFinished": false,
-      "venue": "Stadio Pier Luigi Penzo"
-    },
-    {
-      "id": "401875107",
-      "date": "2026-12-07T19:45Z",
-      "homeTeam": "Fiorentina",
-      "awayTeam": "Cagliari",
-      "homeScore": 0,
-      "awayScore": 0,
-      "status": "SCHEDULED",
-      "espnStatus": "STATUS_SCHEDULED",
-      "statusDetail": "Mon, December 7th at 2:45 PM EST",
-      "state": "pre",
-      "elapsed": "0'",
-      "period": null,
-      "isLive": false,
-      "isFinished": false,
-      "venue": "Stadio Artemio Franchi"
-    }
-  ]
+  "date": "2026-12-08",
+  "updatedAt": "2026-12-08T05:57:20.014478+00:00",
+  "total": 0,
+  "liveCount": 0,
+  "matches": []
 }
