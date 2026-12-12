@@ -1,9 +1,27 @@
 {
   "competition": "Serie A",
   "espnId": "ita.1",
-  "date": "2026-12-10",
-  "updatedAt": "2026-12-11T08:46:32.954139+00:00",
-  "total": 0,
+  "date": "2026-12-11",
+  "updatedAt": "2026-12-12T04:51:29.839121+00:00",
+  "total": 1,
   "liveCount": 0,
-  "matches": []
+  "matches": [
+    {
+      "id": "401874775",
+      "date": "2026-12-11T19:45Z",
+      "homeTeam": "Udinese",
+      "awayTeam": "Frosinone",
+      "homeScore": 2,
+      "awayScore": 3,
+      "status": "FINISHED",
+      "espnStatus": "STATUS_FULL_TIME",
+      "statusDetail": "FT",
+      "state": "post",
+      "elapsed": "90'+8'",
+      "period": 2,
+      "isLive": false,
+      "isFinished": true,
+      "venue": "Stadio Friuli"
+    }
+  ]
 }
