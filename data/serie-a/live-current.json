@@ -1,44 +1,9 @@
 {
   "competition": "Serie A",
   "espnId": "ita.1",
-  "date": "2026-12-14",
-  "updatedAt": "2026-12-14T02:58:15.039652+00:00",
-  "total": 2,
+  "date": "2026-12-15",
+  "updatedAt": "2026-12-14T23:58:17.001542+00:00",
+  "total": 0,
   "liveCount": 0,
-  "matches": [
-    {
-      "id": "401875032",
-      "date": "2026-12-14T17:30Z",
-      "homeTeam": "Atalanta",
-      "awayTeam": "Genoa",
-      "homeScore": 0,
-      "awayScore": 0,
-      "status": "SCHEDULED",
-      "espnStatus": "STATUS_SCHEDULED",
-      "statusDetail": "Mon, December 14th at 12:30 PM EST",
-      "state": "pre",
-      "elapsed": "0'",
-      "period": null,
-      "isLive": false,
-      "isFinished": false,
-      "venue": "New Balance Arena"
-    },
-    {
-      "id": "401874783",
-      "date": "2026-12-14T19:45Z",
-      "homeTeam": "Juventus",
-      "awayTeam": "Monza",
-      "homeScore": 0,
-      "awayScore": 0,
-      "status": "SCHEDULED",
-      "espnStatus": "STATUS_SCHEDULED",
-      "statusDetail": "Mon, December 14th at 2:45 PM EST",
-      "state": "pre",
-      "elapsed": "0'",
-      "period": null,
-      "isLive": false,
-      "isFinished": false,
-      "venue": "Allianz Stadium"
-    }
-  ]
+  "matches": []
 }
