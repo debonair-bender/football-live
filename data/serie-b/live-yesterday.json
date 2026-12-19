@@ -1,9 +1,27 @@
 {
   "competition": "Serie B",
   "espnId": "ita.2",
-  "date": "2026-12-17",
-  "updatedAt": "2026-12-18T03:19:48.149055+00:00",
-  "total": 0,
+  "date": "2026-12-18",
+  "updatedAt": "2026-12-19T03:13:26.376506+00:00",
+  "total": 1,
   "liveCount": 0,
-  "matches": []
+  "matches": [
+    {
+      "id": "401899484",
+      "date": "2026-12-18T19:30Z",
+      "homeTeam": "Hellas Verona",
+      "awayTeam": "Cremonese",
+      "homeScore": 2,
+      "awayScore": 2,
+      "status": "FINISHED",
+      "espnStatus": "STATUS_FULL_TIME",
+      "statusDetail": "FT",
+      "state": "post",
+      "elapsed": "90'+4'",
+      "period": 2,
+      "isLive": false,
+      "isFinished": true,
+      "venue": "Stadio Marcantonio Bentegodi"
+    }
+  ]
 }

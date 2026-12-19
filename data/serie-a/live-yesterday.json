@@ -1,9 +1,44 @@
 {
   "competition": "Serie A",
   "espnId": "ita.1",
-  "date": "2026-12-17",
-  "updatedAt": "2026-12-18T03:19:47.818879+00:00",
-  "total": 0,
+  "date": "2026-12-18",
+  "updatedAt": "2026-12-19T03:13:26.151811+00:00",
+  "total": 2,
   "liveCount": 0,
-  "matches": []
+  "matches": [
+    {
+      "id": "401875016",
+      "date": "2026-12-18T17:30Z",
+      "homeTeam": "Frosinone",
+      "awayTeam": "Lazio",
+      "homeScore": 2,
+      "awayScore": 6,
+      "status": "FINISHED",
+      "espnStatus": "STATUS_FULL_TIME",
+      "statusDetail": "FT",
+      "state": "post",
+      "elapsed": "90'+2'",
+      "period": 2,
+      "isLive": false,
+      "isFinished": true,
+      "venue": "Stadio Benito Stirpe"
+    },
+    {
+      "id": "401874996",
+      "date": "2026-12-18T19:45Z",
+      "homeTeam": "Lecce",
+      "awayTeam": "Internazionale",
+      "homeScore": 1,
+      "awayScore": 5,
+      "status": "FINISHED",
+      "espnStatus": "STATUS_FULL_TIME",
+      "statusDetail": "FT",
+      "state": "post",
+      "elapsed": "90'+3'",
+      "period": 2,
+      "isLive": false,
+      "isFinished": true,
+      "venue": "Via Del Mare"
+    }
+  ]
 }
