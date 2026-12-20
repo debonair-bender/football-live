@@ -1,35 +1,52 @@
 {
   "competition": "Serie A",
   "espnId": "ita.1",
-  "date": "2026-12-18",
-  "updatedAt": "2026-12-19T03:13:26.151811+00:00",
-  "total": 2,
+  "date": "2026-12-19",
+  "updatedAt": "2026-12-20T02:56:34.688840+00:00",
+  "total": 3,
   "liveCount": 0,
   "matches": [
     {
-      "id": "401875016",
-      "date": "2026-12-18T17:30Z",
-      "homeTeam": "Frosinone",
-      "awayTeam": "Lazio",
-      "homeScore": 2,
-      "awayScore": 6,
+      "id": "401874973",
+      "date": "2026-12-19T14:00Z",
+      "homeTeam": "Sassuolo",
+      "awayTeam": "Parma",
+      "homeScore": 4,
+      "awayScore": 1,
       "status": "FINISHED",
       "espnStatus": "STATUS_FULL_TIME",
       "statusDetail": "FT",
       "state": "post",
-      "elapsed": "90'+2'",
+      "elapsed": "90'+8'",
       "period": 2,
       "isLive": false,
       "isFinished": true,
-      "venue": "Stadio Benito Stirpe"
+      "venue": "Mapei Stadium"
     },
     {
-      "id": "401874996",
-      "date": "2026-12-18T19:45Z",
-      "homeTeam": "Lecce",
-      "awayTeam": "Internazionale",
+      "id": "401875044",
+      "date": "2026-12-19T17:00Z",
+      "homeTeam": "AC Milan",
+      "awayTeam": "Como",
       "homeScore": 1,
-      "awayScore": 5,
+      "awayScore": 1,
+      "status": "FINISHED",
+      "espnStatus": "STATUS_FULL_TIME",
+      "statusDetail": "FT",
+      "state": "post",
+      "elapsed": "90'+4'",
+      "period": 2,
+      "isLive": false,
+      "isFinished": true,
+      "venue": "San Siro"
+    },
+    {
+      "id": "401874813",
+      "date": "2026-12-19T19:45Z",
+      "homeTeam": "AS Roma",
+      "awayTeam": "Juventus",
+      "homeScore": 0,
+      "awayScore": 3,
       "status": "FINISHED",
       "espnStatus": "STATUS_FULL_TIME",
       "statusDetail": "FT",
@@ -38,7 +55,7 @@
       "period": 2,
       "isLive": false,
       "isFinished": true,
-      "venue": "Via Del Mare"
+      "venue": "Olimpico"
     }
   ]
 }

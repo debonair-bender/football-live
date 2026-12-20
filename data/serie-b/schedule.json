@@ -1,28 +1,11 @@
 {
   "competition": "Serie B",
   "espnId": "ita.2",
-  "date": "2026-12-19",
-  "updatedAt": "2026-12-19T20:43:56.213587+00:00",
-  "total": 8,
+  "date": "2026-12-20",
+  "updatedAt": "2026-12-20T02:56:34.970276+00:00",
+  "total": 9,
   "liveCount": 0,
   "matches": [
-    {
-      "id": "401899484",
-      "date": "2026-12-18T19:30Z",
-      "homeTeam": "Hellas Verona",
-      "awayTeam": "Cremonese",
-      "homeScore": 2,
-      "awayScore": 2,
-      "status": "FINISHED",
-      "espnStatus": "STATUS_FULL_TIME",
-      "statusDetail": "FT",
-      "state": "post",
-      "elapsed": "90'+4'",
-      "period": 2,
-      "isLive": false,
-      "isFinished": true,
-      "venue": "Stadio Marcantonio Bentegodi"
-    },
     {
       "id": "401899481",
       "date": "2026-12-19T14:00Z",
@@ -141,6 +124,40 @@
       "isLive": false,
       "isFinished": true,
       "venue": "Stadio Cino e Lillo Del Duca"
+    },
+    {
+      "id": "401899486",
+      "date": "2026-12-20T14:00Z",
+      "homeTeam": "Catanzaro",
+      "awayTeam": "Arezzo",
+      "homeScore": 0,
+      "awayScore": 0,
+      "status": "SCHEDULED",
+      "espnStatus": "STATUS_SCHEDULED",
+      "statusDetail": "Sun, December 20th at 9:00 AM EST",
+      "state": "pre",
+      "elapsed": "0'",
+      "period": null,
+      "isLive": false,
+      "isFinished": false,
+      "venue": "Stadio Nicola Ceravolo"
+    },
+    {
+      "id": "401899480",
+      "date": "2026-12-20T16:15Z",
+      "homeTeam": "Palermo",
+      "awayTeam": "Virtus Entella",
+      "homeScore": 0,
+      "awayScore": 0,
+      "status": "SCHEDULED",
+      "espnStatus": "STATUS_SCHEDULED",
+      "statusDetail": "Sun, December 20th at 11:15 AM EST",
+      "state": "pre",
+      "elapsed": "0'",
+      "period": null,
+      "isLive": false,
+      "isFinished": false,
+      "venue": "Stadio Renzo Barbera"
     }
   ]
 }
