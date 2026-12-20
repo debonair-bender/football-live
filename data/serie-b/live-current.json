@@ -2,9 +2,9 @@
   "competition": "Serie B",
   "espnId": "ita.2",
   "date": "2026-12-20",
-  "updatedAt": "2026-12-20T16:34:03.440690+00:00",
+  "updatedAt": "2026-12-20T20:56:05.111520+00:00",
   "total": 2,
-  "liveCount": 1,
+  "liveCount": 0,
   "matches": [
     {
       "id": "401899486",
@@ -28,16 +28,16 @@
       "date": "2026-12-20T16:15Z",
       "homeTeam": "Palermo",
       "awayTeam": "Virtus Entella",
-      "homeScore": 1,
+      "homeScore": 5,
       "awayScore": 0,
-      "status": "FIRST_HALF",
-      "espnStatus": "STATUS_FIRST_HALF",
-      "statusDetail": "16'",
-      "state": "in",
-      "elapsed": "16'",
-      "period": 1,
-      "isLive": true,
-      "isFinished": false,
+      "status": "FINISHED",
+      "espnStatus": "STATUS_FULL_TIME",
+      "statusDetail": "FT",
+      "state": "post",
+      "elapsed": "90'+2'",
+      "period": 2,
+      "isLive": false,
+      "isFinished": true,
       "venue": "Stadio Renzo Barbera"
     }
   ]
