@@ -2,7 +2,7 @@
   "competition": "Serie B",
   "espnId": "ita.2",
   "date": "2026-12-26",
-  "updatedAt": "2026-12-26T03:54:58.463431+00:00",
+  "updatedAt": "2026-12-26T21:14:16.616780+00:00",
   "total": 1,
   "liveCount": 0,
   "matches": [
@@ -11,16 +11,16 @@
       "date": "2026-12-26T16:15Z",
       "homeTeam": "US Avellino",
       "awayTeam": "Juve Stabia",
-      "homeScore": 0,
+      "homeScore": 6,
       "awayScore": 0,
-      "status": "SCHEDULED",
-      "espnStatus": "STATUS_SCHEDULED",
-      "statusDetail": "Sat, December 26th at 11:15 AM EST",
-      "state": "pre",
-      "elapsed": "0'",
-      "period": null,
+      "status": "FINISHED",
+      "espnStatus": "STATUS_FULL_TIME",
+      "statusDetail": "FT",
+      "state": "post",
+      "elapsed": "90'+2'",
+      "period": 2,
       "isLive": false,
-      "isFinished": false,
+      "isFinished": true,
       "venue": "Partenio"
     }
   ]
